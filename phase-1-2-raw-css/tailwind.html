@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>Prodesk IT - Tailwind</title>
+
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+
+<script>
+
+tailwind.config={
+
+darkMode:'class'
+
+}
+
+</script>
+
+
+</head>
+
+
+<body class="bg-white text-gray-900 dark:bg-gray-900 dark:text-white transition">
+
+
+
+
+<nav class="fixed top-0 w-full z-50 
+bg-white/30 dark:bg-gray-900/40 
+backdrop-blur-lg shadow">
+
+
+<div class="max-w-7xl mx-auto px-8 py-5 
+flex justify-between items-center">
+
+
+<div class="flex items-center gap-3">
+
+
+<img src="images/logo.png"
+class="w-12 h-12">
+
+
+<h2 class="text-2xl font-bold">
+Prodesk IT
+</h2>
+
+
+</div>
+
+
+
+
+<div class="flex gap-8 items-center">
+
+
+<a href="#home"
+class="hover:text-blue-500">
+Home
+</a>
+
+
+<a href="#about"
+class="hover:text-blue-500">
+About
+</a>
+
+
+<a href="#services"
+class="hover:text-blue-500">
+Services
+</a>
+
+
+<a href="#contact"
+class="hover:text-blue-500">
+Contact
+</a>
+
+
+
+<button id="darkBtn"
+class="bg-blue-600 text-white px-4 py-2 rounded-lg">
+
+🌙
+
+</button>
+
+
+
+</div>
+
+
+</div>
+
+</nav>
+
+
+<section id="home"
+class="pt-40 px-8 max-w-7xl mx-auto 
+flex flex-col md:flex-row items-center gap-12">
+
+
+
+<div class="flex-1">
+
+
+<h1 class="text-5xl font-bold leading-tight">
+
+We Build Digital Experiences
+
+</h1>
+
+
+<p class="mt-5 text-lg text-gray-600 dark:text-gray-300">
+
+Professional websites, SEO and marketing
+solutions for growing businesses.
+
+</p>
+
+
+
+<button
+class="mt-8 bg-blue-600 text-white
+px-8 py-3 rounded-lg
+hover:scale-110 transition">
+
+Get Started
+
+</button>
+
+
+</div>
+
+
+
+
+
+<div class="flex-1">
+
+
+<img src="images/hero.jpg"
+class="rounded-3xl shadow-xl">
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+<section id="about"
+class="max-w-7xl mx-auto px-8 py-24
+flex flex-col md:flex-row gap-12 items-center">
+
+
+<img src="images/about.jpg"
+class="w-full md:w-1/2 rounded-3xl">
+
+
+
+<div>
+
+
+<h2 class="text-4xl font-bold">
+
+About Prodesk IT
+
+</h2>
+
+
+<p class="mt-5 text-lg">
+
+We provide modern digital solutions
+to help businesses build strong online presence.
+
+</p>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<section id="services"
+class="px-8 py-20 max-w-7xl mx-auto">
+
+
+<h2 class="text-4xl font-bold text-center mb-12">
+
+Our Services
+
+</h2>
+
+
+
+<div class="grid md:grid-cols-3 gap-8">
+
+
+
+<div class="
+p-8 rounded-xl shadow-lg
+bg-white dark:bg-gray-800
+hover:-translate-y-3 transition">
+
+<h3 class="text-2xl font-bold">
+
+SEO
+
+</h3>
+
+
+<p class="mt-3">
+
+Improve ranking and increase traffic.
+
+</p>
+
+</div>
+
+
+
+
+
+<div class="
+p-8 rounded-xl shadow-lg
+bg-white dark:bg-gray-800
+hover:-translate-y-3 transition">
+
+
+<h3 class="text-2xl font-bold">
+
+Web Development
+
+</h3>
+
+
+<p class="mt-3">
+
+Fast and responsive websites.
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+<div class="
+p-8 rounded-xl shadow-lg
+bg-white dark:bg-gray-800
+hover:-translate-y-3 transition">
+
+
+<h3 class="text-2xl font-bold">
+
+Marketing
+
+</h3>
+
+
+<p class="mt-3">
+
+Grow your brand online.
+
+</p>
+
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<section class="px-8 py-20">
+
+
+<h2 class="text-4xl font-bold text-center">
+
+Why Choose Us
+
+</h2>
+
+
+
+<div class="
+grid md:grid-cols-4 gap-6 mt-10
+text-center">
+
+
+<div class="p-5 bg-gray-100 dark:bg-gray-800 rounded">
+
+Expert Team
+
+</div>
+
+
+<div class="p-5 bg-gray-100 dark:bg-gray-800 rounded">
+
+Fast Delivery
+
+</div>
+
+
+<div class="p-5 bg-gray-100 dark:bg-gray-800 rounded">
+
+Affordable
+
+</div>
+
+
+<div class="p-5 bg-gray-100 dark:bg-gray-800 rounded">
+
+24/7 Support
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+<section id="contact"
+class="px-8 py-20">
+
+
+<h2 class="text-4xl font-bold text-center">
+
+Contact Us
+
+</h2>
+
+
+<form class="
+max-w-xl mx-auto mt-10
+flex flex-col gap-5">
+
+
+<input
+class="p-3 rounded border"
+placeholder="Name">
+
+
+<input
+class="p-3 rounded border"
+placeholder="Email">
+
+
+<textarea
+class="p-3 rounded border"
+placeholder="Message"></textarea>
+
+
+
+<button
+class="
+bg-blue-600 text-white
+py-3 rounded-lg
+hover:scale-105 transition">
+
+Send Message
+
+</button>
+
+
+</form>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+
+
+<footer
+class="bg-gray-900 text-white
+text-center py-8">
+
+
+<p>
+
+© 2026 Prodesk IT
+
+</p>
+
+
+<p class="mt-3">
+
+Facebook | Instagram | LinkedIn
+
+</p>
+
+
+</footer>
+
+
+
+
+
+
+
+<script>
+
+
+const btn=document.getElementById("darkBtn");
+
+
+btn.onclick=()=>{
+
+
+document.documentElement.classList.toggle("dark");
+
+
+}
+
+
+</script>
+
+
+
+</body>
+
+</html>
