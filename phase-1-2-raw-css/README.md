@@ -38,11 +38,8 @@ The website is optimized for:
 
 **Live URL:**
 
-Paste your Vercel or Netlify link here.
+steady-cheesecake-91f6b5.netlify.app
 
-Example:
-
-https://your-project.vercel.app
 
 
 
